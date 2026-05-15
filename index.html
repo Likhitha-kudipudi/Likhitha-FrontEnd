@@ -1,55 +1,261 @@
 <!doctype html>
 <html>
   <head>
-    <title>BTech Streams</title>
+    <title>Ice Cream Shop</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: #fffaf5;
+        font-family: Arial, sans-serif;
+      }
+
+      .hi {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url("https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=1400")
+            center/cover;
+        height: 90vh;
+        display: flex;
+        align-items: center;
+        color: white;
+      }
+
+      .card img {
+        height: 250px;
+        object-fit: cover;
+      }
+
+      .offer-box {
+        background: #ff69b4;
+        color: white;
+        border-radius: 15px;
+        padding: 30px;
+      }
+
+      footer {
+        background: #ff69b4;
+      }
+    </style>
   </head>
+
   <body>
-    <h1>
-      <a href="index.html">Home</a>
-      <a href="login.html">Login</a>
-      <a href="register.html">Register</a>
-      <a href="contact.html">Contact</a>
-    </h1>
+    <div class="bg-danger text-light text-center p-2">
+      <h1>Welcome To Frosty Delight Ice Cream Shop</h1>
+    </div>
 
-    <h1>Welcome to BTech Streams Portal</h1>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm px-4">
+      <a class="navbar-brand fw-bold text-danger" href="#"> Frosty Delight </a>
 
-    <p>Select your stream </p>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#demo"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-    <h2>Available Streams</h2>
+      <div class="collapse navbar-collapse" id="demo">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
 
-    <ul>
-      <li>Computer Science Engineering (CSE)</li>
-      <li>Electronics and Communication (ECE)</li>
-      <li>Mechanical Engineering (ME)</li>
-      <li>Civil Engineering (CE)</li>
-    </ul>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Flavors</a>
+          </li>
 
-    <h2>Streams & Fees</h2>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              data-bs-toggle="dropdown"
+            >
+              Categories
+            </a>
 
-    <table border="2" cellpadding="10">
-      <tr>
-        <th>Stream</th>
-        <th>Duration</th>
-        <th>Fees</th>
-      </tr>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="#">Chocolate</a>
+              <a class="dropdown-item" href="#">Fruit</a>
+              <a class="dropdown-item" href="#">Special Sundaes</a>
+            </div>
+          </li>
+        </ul>
 
-      <tr>
-        <td>CSE</td>
-        <td>4 Years</td>
-        <td>₹1,00,000</td>
-      </tr>
+        <form class="d-flex">
+          <input
+            class="form-control me-2"
+            type="search"
+            placeholder="Search Flavors"
+          />
+          <button class="btn btn-danger" type="submit">Search</button>
+        </form>
+      </div>
+    </nav>
 
-      <tr>
-        <td>ECE</td>
-        <td>4 Years</td>
-        <td>₹90,000</td>
-      </tr>
+    <section class="hi">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h1 class="display-3 fw-bold text-warning">SWEET & COLD</h1>
 
-      <tr>
-        <td>ME</td>
-        <td>4 Years</td>
-        <td>₹80,000</td>
-      </tr>
-    </table>
+            <h2 class="mt-3">Delicious Ice Cream For Everyone</h2>
+
+            <p class="mt-3">
+              Enjoy creamy handcrafted ice creams with exciting flavors and
+              refreshing toppings.
+            </p>
+
+            <button class="btn btn-warning btn-lg mt-3">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-5">
+      <h2 class="text-center fw-bold mb-5 text-danger">Popular Flavors</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow border-0 h-100">
+            <img
+              src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600"
+              class="card-img-top"
+              alt="Chocolate Ice Cream"
+            />
+
+            <div class="card-body text-center">
+              <h4 class="card-title">Chocolate Bliss</h4>
+
+              <p class="card-text">
+                Rich creamy chocolate ice cream with choco chips.
+              </p>
+
+              <a href="#" class="btn btn-danger"> Buy Now </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0 h-100">
+            <img
+              src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=600"
+              class="card-img-top"
+              alt="Strawberry Ice Cream"
+            />
+
+            <div class="card-body text-center">
+              <h4 class="card-title">Strawberry Magic</h4>
+
+              <p class="card-text">
+                Fresh strawberry flavor with smooth creamy texture.
+              </p>
+
+              <a href="#" class="btn btn-danger"> Buy Now </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0 h-100">
+            <img
+              src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600"
+              class="card-img-top"
+              alt="Vanilla Ice Cream"
+            />
+
+            <div class="card-body text-center">
+              <h4 class="card-title">Vanilla Dream</h4>
+
+              <p class="card-text">
+                Classic vanilla flavor topped with caramel syrup.
+              </p>
+
+              <a href="#" class="btn btn-danger"> Buy Now </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0 h-100">
+            <img
+              src="https://images.unsplash.com/photo-1516559828984-fb3b99548b21?w=600"
+              class="card-img-top"
+              alt="Mango Ice Cream"
+            />
+
+            <div class="card-body text-center">
+              <h4 class="card-title">Mango Twist</h4>
+
+              <p class="card-text">
+                Tropical mango flavor with fruity freshness.
+              </p>
+
+              <a href="#" class="btn btn-danger"> Buy Now </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0 h-100">
+            <img
+              src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=600"
+              class="card-img-top"
+              alt="Cone Ice Cream"
+            />
+
+            <div class="card-body text-center">
+              <h4 class="card-title">Rainbow Cone</h4>
+
+              <p class="card-text">
+                Colorful scoops loaded with fun and sweetness.
+              </p>
+
+              <a href="#" class="btn btn-danger"> Buy Now </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow border-0 h-100">
+            <img
+              src="https://images.unsplash.com/photo-1629385701021-fcd568a743f6?w=600"
+              class="card-img-top"
+              alt="Sundae"
+            />
+
+            <div class="card-body text-center">
+              <h4 class="card-title">Deluxe Sundae</h4>
+
+              <p class="card-text">
+                Loaded sundae with nuts, syrup, and whipped cream.
+              </p>
+
+              <a href="#" class="btn btn-danger"> Buy Now </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-5">
+      <div class="offer-box text-center">
+        <h2 class="fw-bold">Special Summer Offer ☀️</h2>
+
+        <p class="mt-3">Buy 2 Scoops and Get 1 Free Every Weekend!</p>
+
+        <button class="btn btn-light mt-2">Grab Offer</button>
+      </div>
+    </section>
+    <footer class="text-light text-center p-4 mt-5">
+      <h5>Frosty Delight Ice Cream Shop</h5>
+
+      <p class="mb-0">© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
